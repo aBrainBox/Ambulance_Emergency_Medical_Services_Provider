@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ambulance & Emergency Medical Services Provider | Sign Up</title>
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚑</text></svg>">
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Sign up for an AmbulancePro subscription plan today. Secure online account registration, real-time validation, and member-exclusive benefits.">
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Shared Style -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+
+    <!-- Right Half: Sign Up Form -->
+    <div class="signup-form-side">
+      <div class="signup-form-card fade-in-up">
+        <!-- Brand logo & theme controls -->
+        <div class="auth-header-top">
+          <a href="index.html" class="logo" style="font-weight: 700; font-size: 1.25rem; display: flex; align-items: center; gap: 8px;">
+            <span>🚑</span> AmbulancePro
+          </a>
+          <div class="auth-header-toggles">
+            <button id="theme-toggle" class="control-btn" style="background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-pill); padding: 6px 15px; cursor: pointer; display: flex; align-items: center; gap: 6px; color: var(--text); font-family: var(--font-display); font-size: 0.85rem; font-weight: 600;" aria-label="Toggle dark mode">
+              <i class="fa-solid fa-moon"></i>
+              <span class="btn-label">Dark</span>
+            </button>
+            <button id="rtl-toggle" class="control-btn" style="background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-pill); padding: 6px 15px; cursor: pointer; display: flex; align-items: center; gap: 6px; color: var(--text); font-family: var(--font-display); font-size: 0.85rem; font-weight: 600;" aria-label="Toggle RTL layout">
+              <i class="fa-solid fa-globe"></i>
+              <span class="btn-label">RTL</span>
+            </button>
+          </div>
+        </div>
+        <h2>Create Your Account</h2>
+        <p>Safeguard your family with premium pre-hospital coverage.</p>
+        
+        <!-- SECTION 2: SIGN UP FORM -->
+        <form id="signup-form" novalidate onsubmit="event.preventDefault(); alert('Account created successfully!'); this.reset();">
+          <div class="signup-grid">
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" id="fullname" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            
+            <!-- Email -->
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" class="form-control" placeholder="Enter your email address" required>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label for="phone">Phone Number (India)</label>
+              <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+            </div>
+
+
+            <!-- Password -->
+            <div class="form-group">
+              <label for="password">Password</label>
+              <div class="password-input-wrap" style="width:100%;display:block;">
+                <input type="password" id="password" class="form-control" placeholder="Min. 8 characters" required style="width:100%;display:block;box-sizing:border-box;">
+              </div>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="form-group">
+              <label for="confirm-password">Confirm Password</label>
+              <input type="password" id="confirm-password" class="form-control" placeholder="Re-enter password" required>
+            </div>
+
+            <!-- Agree Checkbox -->
+            <div class="form-group form-group-full">
+              <label class="checkbox-label">
+                <input type="checkbox" id="terms-checkbox" required>
+                <span>I agree to the <a href="#" style="color:var(--primary); font-weight:600;">Terms & Conditions</a> and privacy policies.</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; box-sizing: border-box; display: block; font-size: 1rem; padding: 15px 0; margin-top: 8px;">Create My Account</button>
+        </form>
+
+        <!-- SECTION 3: SOCIAL SIGN UP -->
+        <div class="social-signup-wrap">
+          <div class="divider-text">or sign up with</div>
+          <div class="social-btns">
+            <button class="btn btn-social" onclick="alert('Continuing with Google...')">
+              <i class="fa-brands fa-google" style="color: #ea4335; margin-right: 8px;"></i> Google
+            </button>
+            <button class="btn btn-social" onclick="alert('Continuing with Facebook...')">
+              <i class="fa-brands fa-facebook-f" style="color: #1877f2; margin-right: 8px;"></i> Facebook
+            </button>
+            <button class="btn btn-social" onclick="alert('Continuing with Apple...')">
+              <i class="fa-brands fa-apple" style="color: var(--text); margin-right: 8px;"></i> Apple
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- SECTION 6: ALREADY HAVE AN ACCOUNT? -->
+  <section class="section" style="padding: 50px 0; text-align: center;">
+    <div class="container fade-in-up">
+      <p style="margin-bottom: 15px; font-weight: 500;">Already a member?</p>
+      <a href="login.html" class="btn btn-outline" style="padding: 10px 30px; font-size: 0.9rem;">
+        Log In to Your Account <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER REMOVED -->
+
+  <!-- Unified JS -->
+  <script src="js/main.js"></script>
+  <script>
+    // Automatically pre-select plan from query string if present
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const plan = params.get('plan');
+      const planSelect = document.getElementById('plan');
+      if (plan && planSelect) {
+        // Find matching option and select it
+        const options = Array.from(planSelect.options);
+        const match = options.find(opt => opt.value === plan);
+        if (match) {
+          planSelect.value = plan;
+        }
+      }
+    });
+  </script>
+</body>
+</html>
