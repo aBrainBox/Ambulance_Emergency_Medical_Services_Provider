@@ -294,6 +294,10 @@ body.dark .section-bg-light {
   gap: 15px;
 }
 
+.nav-menu .btn {
+  padding: 5px 10px;
+}
+
 .nav-link {
   font-family: var(--font-display);
   font-weight: 600;
@@ -366,7 +370,7 @@ body.dark .control-btn:hover {
   transition: var(--transition);
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
   .hamburger {
     display: block;
   }
@@ -3664,4 +3668,4 @@ html[dir="rtl"] .form-group-inline {
 .dropdown-item { padding: 10px 20px; font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; color: var(--text); transition: var(--transition); }
 .dropdown-item:hover { background-color: var(--light-bg); color: var(--primary); }
 body.dark .dropdown-item:hover { background-color: var(--navy-2); }
-@media (max-width: 1100px) { .dropdown-menu { position: static; box-shadow: none; transform: none; opacity: 1; visibility: visible; border: none; padding-left: 20px; background: transparent; display: none; } .nav-dropdown.active .dropdown-menu, .nav-dropdown:hover .dropdown-menu { display: flex; } }
+@media (max-width: 1200px) { .dropdown-menu { position: static; box-shadow: none; transform: none; opacity: 1; visibility: visible; border: none; padding-left: 20px; background: transparent; display: none; } .nav-dropdown.active .dropdown-menu, .nav-dropdown:hover .dropdown-menu { display: flex; } }
