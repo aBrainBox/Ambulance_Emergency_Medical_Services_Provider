@@ -1174,7 +1174,7 @@ body.dark .control-btn:hover {
 
 .dispatch-unit-loc {
   font-size: 0.85rem;
-  color: var(--gray);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .dispatch-status-eta {
@@ -1220,7 +1220,7 @@ body.dark .control-btn:hover {
 .dispatch-eta {
   font-weight: 600;
   font-size: 0.9rem;
-  color: var(--gray);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 /* Newsletter section */
